@@ -81,3 +81,6 @@ end
 for _, bind in ipairs(mouse_binds) do
 	hl.bind(bind[1], bind[2], { mouse = true })
 end
+
+-- Lid switch
+hl.bind("switch:Lid Switch", hl.dsp.exec_cmd("hyprlock"), { locked = true })
