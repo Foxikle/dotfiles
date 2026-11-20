@@ -37,9 +37,13 @@ hl.config({
 		},
 		wobble = {
 			enabled = true,
-			stiffness = 150,
+			stiffness = 200,
 			intensity = 1,
+			damping = 6,
 		},
+	},
+	render = {
+		cm_auto_hdr = 0,
 	},
 	animations = {
 		enabled = true,

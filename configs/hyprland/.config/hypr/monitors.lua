@@ -3,7 +3,15 @@ local M = {}
 local helpers = require("scripts.helpers")
 local hostname = helpers.get_hostname()
 
-local laptop_monitor = { output = "eDP-1", mode = "preferred", position = "0x0", scale = "1" }
+local laptop_monitor = {
+  output = "eDP-1",
+  bitdepth = 10,
+  mode = "preferred",
+  position = "0x0",
+  scale = "1",
+  vrr = 2,
+  supports_hdr = 1,
+}
 local monitors = {
   arch = {
     primary = { output = "DP-2", mode = "1920x1080@60", position = "0x0", scale = "1" },
